@@ -1,0 +1,19 @@
+{
+  "name": "hamsa",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "socket": "node src/server/socket.mjs"
+  },
+  "dependencies": {
+    "next": "15.0.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "socket.io": "4.8.0",
+    "socket.io-client": "4.8.0",
+    "ioredis": "5.4.1",
+    "pg": "8.13.0"
+  }
+}
