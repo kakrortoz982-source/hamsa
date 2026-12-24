@@ -8,7 +8,7 @@
     "socket": "node src/server/socket.mjs"
   },
   "dependencies": {
-    "next": "15.0.0",
+    "next": "^15.5.7",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "socket.io": "4.8.0",
